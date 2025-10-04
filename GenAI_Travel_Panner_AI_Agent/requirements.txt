@@ -1,0 +1,5 @@
+agno
+streamlit
+google-generativeai
+python-dotenv
+google-search-results
